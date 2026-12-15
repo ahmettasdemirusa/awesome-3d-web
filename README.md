@@ -54,6 +54,7 @@ Every GitHub link was checked for activity (not archived) when it was added. Las
 - [Spin360](https://github.com/ahmettasdemirusa/spin360) - A zero-dependency 360° product viewer web component for image sequences and sprite sheets, under 5 KB gzipped.
 - [Pannellum](https://github.com/mpetroff/pannellum) - A lightweight panorama viewer for equirectangular and cube-map images.
 - [Photo Sphere Viewer](https://github.com/mistic100/Photo-Sphere-Viewer) - 360° spherical panoramas with markers, virtual tours and plugins.
+- [DevXR Studio](https://studio.devxr.fr/) - Hosts GLB models for sharing via browser links and embedding in iframes (free for up to three models).
 
 ## Physics and animation
 
