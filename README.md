@@ -81,6 +81,7 @@ Every GitHub link was checked for activity (not archived) when it was added. Las
 
 - [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) - The glTF SDK and CLI: `optimize`, Meshopt/Draco compression, KTX2/WebP textures. [Docs](https://gltf-transform.dev/).
 - [gltf.report](https://gltf.report/) - Inspect and optimize glTF files in the browser.
+- [Voxel3D GLB Viewer](https://voxel3d.app/en/glb-viewer) - Open local GLB and glTF files, including separate glTF textures, and inspect them in the browser without uploading them.
 - [meshoptimizer](https://github.com/zeux/meshoptimizer) - Mesh simplification and compression; decoders ship with three.js.
 - [Draco](https://github.com/google/draco) - Google's geometry compression library.
 - [KTX-Software](https://github.com/KhronosGroup/KTX-Software) - Tools for KTX2 / Basis Universal GPU-compressed textures.
