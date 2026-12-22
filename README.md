@@ -69,6 +69,7 @@ Every GitHub link was checked for activity (not archived) when it was added. Las
 - [three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh) - A BVH for fast raycasting and spatial queries on large meshes.
 - [Spark](https://github.com/sparkjsdev/spark) - An advanced 3D Gaussian Splatting renderer for three.js.
 - [GaussianSplats3D](https://github.com/mkkellogg/GaussianSplats3D) - A three.js implementation of 3D Gaussian Splatting.
+- [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) - TypeScript renderer for volumetric clouds and lightning in an HTML canvas.
 
 ## Shaders
 
