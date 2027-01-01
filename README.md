@@ -51,6 +51,7 @@ Every GitHub link was checked for activity (not archived) when it was added. Las
 ## Product viewers, AR and 360°
 
 - [&lt;model-viewer&gt;](https://github.com/google/model-viewer) - Google's web component for glTF models, with AR on Android and iOS. [Docs](https://modelviewer.dev/).
+- [Web3D Kit](https://github.com/mkostoev10-hue/web3d-kit) - Browser editor that turns a GLB and its camera, lighting and material settings into a standalone Three.js product viewer.
 - [Spin360](https://github.com/ahmettasdemirusa/spin360) - A zero-dependency 360° product viewer web component for image sequences and sprite sheets, under 5 KB gzipped.
 - [Pannellum](https://github.com/mpetroff/pannellum) - A lightweight panorama viewer for equirectangular and cube-map images.
 - [Photo Sphere Viewer](https://github.com/mistic100/Photo-Sphere-Viewer) - 360° spherical panoramas with markers, virtual tours and plugins.
